@@ -31,7 +31,7 @@ AHK v2 helper script designed to streamline gameplay in Roblox **Doors**.
 * **Anti A-90**
 * **Breaker Puzzle Hotkeys**
 
-*Controls and hotkey bindings are displayed in the help menu upon launching the script.*
+*Controls and hotkey bindings are displayed in the help menu upon launching the script. All functions except terminating the script work only in game.*
 
 ### 💬 Feedback & Ideas
 
@@ -65,7 +65,7 @@ Autohotkey скрипт для упрощения прохождения Roblox 
 * 🛡️ **Анти A-90**
 * 🔌 **Горячие клавиши для электрощитка**
 
-*Список горячих клавиш отображается в справке при запуске скрипта.*
+*Список горячих клавиш отображается в справке при запуске скрипта. Все функции кроме завершения скрипта работают только внутри игры.*
 
 ### 💬 Обратная связь и идеи
 
