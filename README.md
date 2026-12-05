@@ -17,7 +17,7 @@ AHK v2 helper script designed to streamline gameplay in Roblox **Doors**.
 ### 📌 Development Status
 
 - [x] **The Hotel**
-- [ ] **The Mines**
+- [x] **The Mines**
 - [ ] **Backdoor**
 - [ ] **Outdoors**
 - [ ] **Archives**
@@ -52,7 +52,7 @@ Autohotkey скрипт для упрощения прохождения Roblox 
 ### 📌 Статус разработки
 
 - [x] **Отель**
-- [ ] **Шахты**
+- [x] **Шахты**
 - [ ] **Черный ход**
 - [ ] **Улица**
 - [ ] **Архивы**
