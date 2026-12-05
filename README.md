@@ -20,13 +20,14 @@ AHK v2 helper script designed to streamline gameplay in Roblox **Doors**.
 - [ ] **The Mines**
 - [ ] **Backdoor**
 - [ ] **Outdoors**
-- [ ] **Rooms**
+- [ ] **Archives**
+- [ ] **Stairwell**
 
 ### ✨ Features
 
 * **Door Counter:** On-screen counter overlay to track what door you should open next.
 * **Rapid E**
-* **30-second Countdown Timer**
+* **35-second Countdown Timer for Rush or Ambush's rebounds**
 * **Library Code Panel:** On-screen HUD to easily enter code without memorizing it.
 * **Anti A-90**
 * **Breaker Puzzle Hotkeys**
@@ -36,7 +37,7 @@ AHK v2 helper script designed to streamline gameplay in Roblox **Doors**.
 ### 💬 Feedback & Ideas
 
 Got suggestions, bug reports, or feature ideas? Feel free to open an Issue or contact me directly:
-* **Discord:** `@capturingyourinterest`
+* **Discord:** `@actuallyimnotinto`
 
 <br/>
 
@@ -54,13 +55,14 @@ Autohotkey скрипт для упрощения прохождения Roblox 
 - [ ] **Шахты**
 - [ ] **Черный ход**
 - [ ] **Улица**
-- [ ] **Комнаты**
+- [ ] **Архивы**
+- [ ] **Лестничный пролёт**
 
 ### ✨ Что умеет
 
 * 🚪 **Счётчик комнат:** Оверлей, отображающий номер двери, которую надо открыть следующей.
 * ⚡ **Быстрое нажатие E**
-* ⏱️ **30-секундный таймер**
+* ⏱️ **35-секундный таймер для Раша или отскоков Амбуша**
 * 📚 **Панель кода от библиотеки:** Оверлей для ввода цифр от замка, чтобы не держать их у себя в голове.
 * 🛡️ **Анти A-90**
 * 🔌 **Горячие клавиши для электрощитка**
@@ -70,4 +72,4 @@ Autohotkey скрипт для упрощения прохождения Roblox 
 ### 💬 Обратная связь и идеи
 
 Если у вас есть идеи по улучшению, отзывы или вы нашли баг — создавайте Issue или пишите напрямую:
-* **Discord:** `@capturingyourinterest`
+* **Discord:** `@actuallyimnotinto`
