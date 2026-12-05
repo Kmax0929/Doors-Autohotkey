@@ -29,7 +29,7 @@ AHK v2 helper script designed to streamline gameplay in Roblox **Doors**.
 * **Rapid E**
 * **35-second Countdown Timer for Rush or Ambush's rebounds**
 * **Library Code Panel:** On-screen HUD to easily enter code without memorizing it.
-* **Anti A-90**
+* **Anti Ransom**
 * **Breaker Puzzle Hotkeys**
 
 *Controls and hotkey bindings are displayed in the help menu upon launching the script. All functions except terminating the script work only in game.*
@@ -64,7 +64,7 @@ Autohotkey скрипт для упрощения прохождения Roblox 
 * ⚡ **Быстрое нажатие E**
 * ⏱️ **35-секундный таймер для Раша или отскоков Амбуша**
 * 📚 **Панель кода от библиотеки:** Оверлей для ввода цифр от замка, чтобы не держать их у себя в голове.
-* 🛡️ **Анти A-90**
+* 🛡️ **Анти Ренсом**
 * 🔌 **Горячие клавиши для электрощитка**
 
 *Список горячих клавиш отображается в справке при запуске скрипта. Все функции кроме завершения скрипта работают только внутри игры.*
